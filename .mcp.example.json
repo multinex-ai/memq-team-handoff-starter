@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "memq": {
+      "type": "http",
+      "url": "https://mcp.multinex.ai/mcp/v1",
+      "transport": "streamable-http",
+      "headers": {
+        "Authorization": "Bearer $MEMQ_API_KEY"
+      }
+    }
+  }
+}

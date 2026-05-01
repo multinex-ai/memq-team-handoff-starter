@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "add_memory",
+    "arguments": {
+      "text": "Team handoff: checkout validation now depends on the org billing summary, active subscription state, and explicit entitlement gates.",
+      "memory_type": "checkpoint",
+      "tags": ["team-handoff", "developer-continuity", "memq-starter"]
+    }
+  }
+}
